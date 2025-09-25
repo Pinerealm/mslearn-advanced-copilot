@@ -9,7 +9,52 @@ Gain more practical experience by using this repository that contains a Python W
 ## Requirements
 
 1. Enable your [GitHub Copilot service](https://github.com/github-copilot/signup)
-1. Open [this repository with Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-python)
+2. Open [this repository with Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-python)
+
+## 🚀 Getting Started
+
+### Run in GitHub Codespaces or Dev Container
+
+1. **Open in Codespaces**  
+   Click the "Open in GitHub Codespaces" badge at the top of this README, or open this repository in your own Codespace.
+
+2. **Dev Container (VS Code)**  
+   - Make sure you have [Visual Studio Code](https://code.visualstudio.com/) and the [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) installed.
+   - Open the project folder in VS Code.
+   - When prompted, reopen in the dev container.
+
+3. **The API server will start automatically**  
+   The FastAPI server runs on port 8000.  
+   - Access the API docs at: [http://localhost:8000/docs](http://localhost:8000/docs)
+
+### Run Locally (without Dev Container)
+
+1. **Install Python 3.10+**  
+   Make sure you have Python 3.10 or newer installed.
+
+2. **Install dependencies**  
+   ```sh
+   python -m venv venv
+   source venv/bin/activate
+   pip install -r requirements.txt
+   ```
+
+3. **Start the FastAPI server**  
+   ```sh
+   uvicorn main:app --reload
+   ```
+   The API will be available at [http://localhost:8000](http://localhost:8000).
+
+### Run Tests
+
+To run the unit tests:
+```sh
+python -m unittest
+```
+
+---
+
+For more details, see the API documentation at `/docs` once the server is running.
 
 ## 💪🏽 Exercise
 The current API is not exposing country/{country} which needs to be implemented to list cities. The route should allow only GET HTTP requests with a JSON response providing information from the historical high and low for that country, city, and given month.
